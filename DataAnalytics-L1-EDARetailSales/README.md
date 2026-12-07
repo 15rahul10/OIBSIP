@@ -68,14 +68,22 @@ The datasets were analyzed separately and their sales figures were not combined.
 - Analyze customer demand for high-revenue products.
 
 ## 8. Project Structure
-```text
 DataAnalytics-L1-EDARetailSales/
 │
 ├── README.md
 ├── RahulJaiswal_Task1.ipynb
 ├── retail_sales_dataset.csv
-└── superstore_sales.txt
-```
+├── superstore_sales.txt
+│
+└── Screenshots/
+    ├── README.md
+    ├── monthly_sales.png
+    ├── quarterly_sales.png
+    ├── age_distribution.png
+    ├── gender_distribution.png
+    ├── category_revenue.png
+    ├── correlation_heatmap.png
+    └── top_10_products.png
 
 ## 9. How to Run
 1. Install Python and Jupyter Notebook.
