@@ -68,6 +68,7 @@ The datasets were analyzed separately and their sales figures were not combined.
 - Analyze customer demand for high-revenue products.
 
 ## 8. Project Structure
+...
 DataAnalytics-L1-EDARetailSales/
 │
 ├── README.md
