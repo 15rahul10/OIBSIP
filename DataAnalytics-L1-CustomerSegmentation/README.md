@@ -102,11 +102,23 @@ K-Means was applied using the standardised RFM features to identify three custom
 The project includes:
 
 - Revenue Distribution
+- <img width="1182" height="545" alt="image" src="https://github.com/user-attachments/assets/101bd7db-b7f5-4fa7-8ace-056d87884f63" />
+
 - Monthly Sales Trend
+- <img width="1262" height="562" alt="image" src="https://github.com/user-attachments/assets/355838d6-7639-4bdb-b6cc-0544377463e1" />
+
 - Elbow Method Graph
+- <img width="1151" height="540" alt="image" src="https://github.com/user-attachments/assets/c7db52c1-7a04-4ea7-b005-153ae87b11a1" />
+
 - Recency vs Frequency Scatter Plot
+- <img width="1231" height="630" alt="image" src="https://github.com/user-attachments/assets/71d7a52a-d514-4b25-9ce1-8eb01c4755ac" />
+
 - Frequency vs Monetary Scatter Plot
+- <img width="1160" height="626" alt="image" src="https://github.com/user-attachments/assets/aa052d7b-9754-4f82-ad3f-b98b18bdba81" />
+
 - Customer Distribution Bar Chart
+- <img width="885" height="540" alt="image" src="https://github.com/user-attachments/assets/8a6564f9-66f9-4724-8a4a-2075961d6a51" />
+
 
 ### 11. Business Insights and Marketing Recommendations
 
