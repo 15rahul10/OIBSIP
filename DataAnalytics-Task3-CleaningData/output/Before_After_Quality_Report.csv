@@ -1,0 +1,9 @@
+Metric,Before Cleaning,After Cleaning
+Total Rows,1460,1460
+Total Columns,81,81
+Missing Values,7829,0
+Duplicate Rows,0,0
+Numerical Columns,38,36
+Categorical Columns,43,45
+Data Type Corrections,"Id=int64, MSSubClass=int64, SalePrice=int64","Id=object, MSSubClass=object, SalePrice=float64"
+Columns with Changed Data Types,0,3
