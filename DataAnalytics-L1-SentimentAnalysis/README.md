@@ -151,16 +151,24 @@ Sentiment analysis can be useful for:
 ## 📁 Project Structure
 
 ```text
-DataAnalytics-L1-SentimentAnalysis/
+OIBSIP/
 │
-├── RahulJaiswal_Task4.ipynb
-├── README.md
-└── Screenshots/
-    ├── sentiment_distribution.png
-    ├── positive_wordcloud.png
-    ├── negative_wordcloud.png
-    ├── neutral_wordcloud.png
-    └── confusion_matrices.png
+└── DataAnalytics-L1-SentimentAnalysis/
+    │
+    ├── README.md
+    │
+    ├── RahulJaiswal_Task4.ipynb
+    │
+    ├── twitter_training.csv
+    │
+    └── Screenshots/
+        └── README.md
+            ├── Sentiment Distribution Chart
+            ├── Positive WordCloud
+            ├── Negative WordCloud
+            ├── Neutral WordCloud
+            ├── Naive Bayes Confusion Matrix
+            └── Logistic Regression Confusion Matrix
 ```
 
 
