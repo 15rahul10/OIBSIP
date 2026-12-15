@@ -144,14 +144,20 @@ Ridge Regression achieved an R² score of approximately 64.13% on the test datas
 - Model coefficients provided insights into the relative contribution of selected features.
 
 ## 📁 Repository Structure
-
-```text
+'''
 OIBSIP/
 └── DataAnalytics-L2-HousePricePrediction/
     ├── RahulJaiswal_L2_Task1.ipynb
     ├── README.md
+    ├── Melbourne_housing_FULL.csv
     └── screenshots/
-```
+        ├── 01-Price-Distribution.png
+        ├── 02-Correlation-Heatmap.png
+        ├── 03-Actual-vs-Predicted.png
+        ├── 04-Residual-Plot.png
+        ├── 05-Model-Performance.png
+        └── 06-Coefficient-Analysis.png
+        '''
 
 ## ▶️ How to Run the Project
 
