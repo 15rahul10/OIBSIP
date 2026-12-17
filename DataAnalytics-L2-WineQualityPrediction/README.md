@@ -94,8 +94,8 @@ The project includes:
 ```text
 DataAnalytics-L2-Wine-Quality-Prediction/
 │
-├── dataset/
-│   └── winequality-red.csv
+├
+│── winequality-red.csv
 │
 ├── Screenshots/
 │   ├── Quality_Distribution.png
