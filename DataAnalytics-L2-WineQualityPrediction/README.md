@@ -102,7 +102,7 @@ DataAnalytics-L2-Wine-Quality-Prediction/
 │   ├── Correlation_Heatmap.png
 │   ├── Confusion_Matrix.png
 │   |── Feature_Importance.png
-|   |── .png
+|   |── Model Performance Comparison.png
 │
 ├── RahulJaiswal_L2_Task2.ipynb
 └── README.md
